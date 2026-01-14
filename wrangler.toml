@@ -1,0 +1,14 @@
+name = "twenty-webhooks-worker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+TWENTY_API_URL = "https://twenty.chatflux.ai/api"
+SITE_ID = "cf_chatflux"
+
+# Secrets (set via wrangler secret put):
+# TWENTY_API_KEY - API key from Twenty CRM
+# FB_PIXEL_ID - Facebook Pixel ID (from Events Manager)
+# FB_ACCESS_TOKEN - Facebook Conversions API Token
+# ENDPOINTS (optional) - JSON array of additional endpoint URLs
+

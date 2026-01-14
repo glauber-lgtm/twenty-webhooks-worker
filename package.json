@@ -1,0 +1,25 @@
+{
+  "name": "twenty-webhooks-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker to process Twenty CRM webhooks and send to Facebook CAPI",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "twenty",
+    "crm",
+    "webhook"
+  ],
+  "author": "ChatFlux",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260114.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.59.1"
+  }
+}
